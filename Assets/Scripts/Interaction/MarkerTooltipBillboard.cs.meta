@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: bf1b318092fe6454cb81d03a2e26c1a6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tooltipText: {fileID: 4375941581860327525, guid: f497835e197a7d94ba588c231533ce9c, type: 3}
+  - tooltipRoot: {fileID: 5198270520555860908, guid: f497835e197a7d94ba588c231533ce9c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

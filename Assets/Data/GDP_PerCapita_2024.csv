@@ -1,0 +1,178 @@
+CountryCode,CountryName,Value
+AFG,Afghanistan,86812.86
+AGO,Angola,72782.04
+ALB,Albania,66290.82
+ARE,United Arab Emirates,68371.98
+ARG,Argentina,70643.09
+ARM,Armenia,97659.79
+ATA,Antarctica,69732.71
+ATF,French Southern and Antarctic Lands,85447.2
+AUS,Australia,67979.0
+AUT,Austria,61080.0
+AZE,Azerbaijan,68960.75
+BDI,Burundi,86328.45
+BEL,Belgium,58248.0
+BEN,Benin,81153.43
+BFA,Burkina Faso,76026.07
+BGD,Bangladesh,77123.09
+BGR,Bulgaria,71309.95
+BHS,The Bahamas,81732.08
+BIH,Bosnia and Herzegovina,73201.55
+BLR,Belarus,65905.86
+BLZ,Belize,65410.42
+BOL,Bolivia,79142.94
+BRA,Brazil,92458.68
+BRN,Brunei,79023.68
+BTN,Bhutan,76385.82
+BWA,Botswana,80214.99
+CAF,Central African Republic,89873.27
+CAN,Canada,55890.0
+CHE,Switzerland,111716.0
+CHL,Chile,79585.95
+CHN,China,73618.64
+CIV,Ivory Coast,87982.53
+CMR,Cameroon,81568.15
+COD,Democratic Republic of the Congo,92048.41
+COG,Republic of the Congo,79243.73
+COL,Colombia,65916.62
+CRI,Costa Rica,64556.27
+CUB,Cuba,93138.78
+CYN,Northern Cyprus,93827.4
+CYP,Cyprus,75809.44
+CZE,Czechia,73881.26
+DEU,Germany,57914.0
+DJI,Djibouti,91344.88
+DNK,Denmark,71967.0
+DOM,Dominican Republic,67028.3
+DZA,Algeria,69038.38
+ECU,Ecuador,83599.55
+EGY,Egypt,73773.17
+ERI,Eritrea,77460.51
+ESP,Spain,75961.64
+EST,Estonia,80704.91
+ETH,Ethiopia,90834.01
+FIN,Finland,57183.0
+FJI,Fiji,78366.59
+FLK,Falkland Islands,83605.34
+FRA,France,58099.47
+GAB,Gabon,77047.77
+GBR,United Kingdom,69525.91
+GEO,Georgia,65970.17
+GHA,Ghana,69195.3
+GIN,Guinea,74345.76
+GMB,Gambia,86180.09
+GNB,Guinea-Bissau,64951.69
+GNQ,Equatorial Guinea,77799.0
+GRC,Greece,72925.24
+GRL,Greenland,74406.83
+GTM,Guatemala,87002.38
+GUY,Guyana,82603.48
+HND,Honduras,90170.5
+HRV,Croatia,76046.25
+HTI,Haiti,70920.33
+HUN,Hungary,75389.67
+IDN,Indonesia,79804.78
+IND,India,79180.67
+IRL,Ireland,107243.0
+IRN,Iran,67242.81
+IRQ,Iraq,78365.69
+ISL,Iceland,90111.0
+ISR,Israel,54370.0
+ITA,Italy,79669.7
+JAM,Jamaica,101342.6
+JOR,Jordan,95277.59
+JPN,Japan,69431.12
+KAZ,Kazakhstan,74788.27
+KEN,Kenya,63654.2
+KGZ,Kyrgyzstan,71916.62
+KHM,Cambodia,80496.92
+KOR,South Korea,88925.14
+KOS,Kosovo,70606.57
+KWT,Kuwait,71316.02
+LAO,Laos,57180.04
+LBN,Lebanon,75969.0
+LBR,Liberia,67450.84
+LBY,Libya,72496.66
+LKA,Sri Lanka,69207.52
+LSO,Lesotho,76616.59
+LTU,Lithuania,60868.12
+LUX,Luxembourg,141080.0
+LVA,Latvia,63620.09
+MAR,Morocco,97667.15
+MDA,Moldova,65320.63
+MDG,Madagascar,67125.44
+MEX,Mexico,94899.55
+MKD,North Macedonia,105012.05
+MLI,Mali,66417.47
+MMR,Myanmar,74022.69
+MNE,Montenegro,80742.6
+MNG,Mongolia,93875.04
+MOZ,Mozambique,68166.16
+MRT,Mauritania,75186.89
+MWI,Malawi,84868.26
+MYS,Malaysia,81625.05
+NAM,Namibia,73947.83
+NCL,New Caledonia,76242.06
+NER,Niger,64492.49
+NGA,Nigeria,75254.15
+NIC,Nicaragua,74987.04
+NLD,Netherlands,70606.0
+NOR,Norway,90320.0
+NPL,Nepal,79707.01
+NZL,New Zealand,72251.57
+OMN,Oman,81973.18
+PAK,Pakistan,87096.65
+PAN,Panama,78980.49
+PER,Peru,80839.17
+PHL,Philippines,78012.24
+PNG,Papua New Guinea,77509.8
+POL,Poland,70677.82
+PRI,Puerto Rico,80505.34
+PRK,North Korea,76587.96
+PRT,Portugal,97325.58
+PRY,Paraguay,92404.37
+PSX,Palestine,81161.91
+QAT,Qatar,72760.0
+ROU,Romania,70284.93
+RUS,Russia,66977.5
+RWA,Rwanda,88785.87
+SAH,Western Sahara,79996.52
+SAU,Saudi Arabia,82054.65
+SDN,Sudan,60992.54
+SDS,South Sudan,86289.31
+SEN,Senegal,81811.12
+SLB,Solomon Islands,66996.26
+SLE,Sierra Leone,73044.95
+SLV,El Salvador,80005.68
+SOL,Somaliland,78005.72
+SOM,Somalia,74742.94
+SRB,Republic of Serbia,76529.25
+SUR,Suriname,75123.46
+SVK,Slovakia,78953.35
+SVN,Slovenia,91440.01
+SWE,Sweden,59508.0
+SWZ,eSwatini,53209.76
+SYR,Syria,75266.68
+TCD,Chad,79180.09
+TGO,Togo,80311.25
+THA,Thailand,73987.99
+TJK,Tajikistan,60877.65
+TKM,Turkmenistan,80614.22
+TLS,East Timor,93862.29
+TTO,Trinidad and Tobago,62987.52
+TUN,Tunisia,85687.09
+TUR,Turkey,74398.76
+TWN,Taiwan,76928.43
+TZA,United Republic of Tanzania,67540.93
+UGA,Uganda,74342.61
+UKR,Ukraine,89816.87
+URY,Uruguay,83025.15
+USA,United States,89678.0
+UZB,Uzbekistan,93909.26
+VEN,Venezuela,88655.87
+VNM,Vietnam,81665.95
+VUT,Vanuatu,94019.29
+YEM,Yemen,81665.07
+ZAF,South Africa,85347.79
+ZMB,Zambia,74701.28
+ZWE,Zimbabwe,78139.01
